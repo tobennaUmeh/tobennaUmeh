@@ -9,7 +9,7 @@ At Fidelity Bank, I’ve built mobile identity checks for customers and payment 
 ## Selected work
 
 **[Lexi-Bell](https://umehtobenna.com.ng/work/lexibell)** · Product design & full-stack engineering<br>
-Designed the platform’s interfaces, implemented them in React, and built the Node.js API and deployed the platform in the cloud.
+Designed the platform’s interfaces and built them in React. For the operations app, I built a NestJS API backed by PostgreSQL and Prisma, with Redis and BullMQ for background jobs.
 
 **[Fidelity Corporate Banking](https://umehtobenna.com.ng/work/fidelity-corporate)** · Web engineering<br>
 Built transfer and approval screens for finance teams, including bulk payments and controls for who can initiate or approve a transaction.
@@ -27,13 +27,23 @@ I also developed the frontend for Logistat and worked across the frontend and ba
 ![React](./assets/stack/react.svg)
 ![Next.js](./assets/stack/nextjs.svg)
 ![React Native](./assets/stack/react-native.svg)
+![TanStack Start](./assets/stack/tanstack-start.svg)
+![Tailwind CSS](./assets/stack/tailwind-css.svg)
 
-**Backend & data**
+**Backend & APIs**
 
 ![Go](./assets/stack/go.svg)
 ![Node.js](./assets/stack/nodejs.svg)
+![NestJS](./assets/stack/nestjs.svg)
 ![Express](./assets/stack/express.svg)
+
+**Data & background jobs**
+
+![PostgreSQL](./assets/stack/postgresql.svg)
+![Prisma](./assets/stack/prisma.svg)
 ![MongoDB](./assets/stack/mongodb.svg)
+![Redis](./assets/stack/redis.svg)
+![BullMQ](./assets/stack/bullmq.svg)
 
 **UI/UX**
 
