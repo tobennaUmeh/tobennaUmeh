@@ -42,6 +42,7 @@ I also developed the frontend for Logistat and worked across the frontend and ba
 ![PostgreSQL](./assets/stack/postgresql.svg)
 ![Prisma](./assets/stack/prisma.svg)
 ![MongoDB](./assets/stack/mongodb.svg)
+![Mongoose](./assets/stack/mongoose.svg)
 ![Redis](./assets/stack/redis.svg)
 ![BullMQ](./assets/stack/bullmq.svg)
 
