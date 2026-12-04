@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="264" viewBox="0 0 1000 264" role="img" aria-labelledby="title desc">
+  <title id="title">Tobenna Umeh · Full-stack software engineer</title>
+  <desc id="desc">Cream lettering on midnight blue beside a violet, ribbon-striped TU monogram.</desc>
+  <defs>
+    <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+      <rect width="8" height="8" fill="#6b62ef"/>
+      <rect width="2.4" height="8" fill="#c7bfff"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="264" rx="16" fill="#18172b"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="44" y="123" fill="#faf8f1" font-size="83" font-weight="700" letter-spacing="-4">Tobenna Umeh</text>
+    <text x="49" y="183" fill="#c9c2ff" font-size="36" letter-spacing="-.6">Full-stack software engineer</text>
+  </g>
+  <g transform="translate(699 38)">
+    <path fill="#a69aff" d="M0 0h142v41H94v147H48V41H0z"/>
+    <path fill="url(#lines)" d="M112 54h46v49q0 41 30 41t30-41V0h46v103q0 87-76 87t-76-87z"/>
+  </g>
+</svg>
