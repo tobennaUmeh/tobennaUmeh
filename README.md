@@ -30,6 +30,7 @@ I also developed the frontend for Logistat and worked across the frontend and ba
 
 **Backend & data**
 
+![Go](./assets/stack/go.svg)
 ![Node.js](./assets/stack/nodejs.svg)
 ![Express](./assets/stack/express.svg)
 ![MongoDB](./assets/stack/mongodb.svg)
